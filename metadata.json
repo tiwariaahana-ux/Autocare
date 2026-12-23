@@ -1,0 +1,8 @@
+{
+  "name": "Remix AutoCare",
+  "description": "Vehicle Service \u0026 Maintenance Management System for managing customer vehicles, service bookings, maintenance records, billing, CSV/JSON data exports, and monthly revenue analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
